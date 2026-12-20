@@ -1,0 +1,1 @@
+Build the smallest Python log timing extractor: sum every took=<1-30 digits>ms occurrence in the input file (anywhere, lowercase only), exact big integers, output the plain decimal total or 0.
